@@ -1,0 +1,12 @@
+
+student = {
+    "name": "Rahul",
+    "roll_no": 101,
+    "course": "BCA",
+    "marks": 85
+}
+
+print("Student Details")
+
+for key, value in student.items():
+    print(key, ":", value)
