@@ -1,0 +1,12 @@
+
+start = int(input("Enter starting number: "))
+end = int(input("Enter ending number: "))
+
+for num in range(start, end + 1):
+    digits = str(num)
+    power = len(digits)
+
+    total = sum(int(digit) ** power for digit in digits)
+
+    if total == num:
+        print(num, "is an Armstrong number")
