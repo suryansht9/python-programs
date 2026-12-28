@@ -1,0 +1,13 @@
+
+import pandas as pd
+
+data = {
+    "Department": ["IT", "HR", "IT", "HR", "IT"],
+    "Salary": [30000, 25000, 40000, 28000, 35000]
+}
+
+df = pd.DataFrame(data)
+
+result = df.groupby("Department")["Salary"].mean()
+
+print(result)
