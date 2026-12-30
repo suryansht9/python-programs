@@ -1,0 +1,19 @@
+
+import pandas as pd
+
+data = {
+    "Name": ["Amit", "Rahul", "Priya", "Neha"],
+    "Marks": [85, None, 90, None],
+    "Age": [20, 21, None, 22]
+}
+
+df = pd.DataFrame(data)
+
+print("Original Data:")
+print(df)
+
+df["Marks"] = df["Marks"].fillna(df["Marks"].mean())
+df["Age"] = df["Age"].fillna(df["Age"].mean())
+
+print("\nCleaned Data:")
+print(df)
