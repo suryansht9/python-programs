@@ -1,0 +1,15 @@
+
+class Number:
+    def __init__(self, value):
+        self.value = value
+
+    def __add__(self, other):
+        return Number(self.value + other.value)
+
+
+n1 = Number(100)
+n2 = Number(200)
+
+result = n1 + n2
+
+print("Addition:", result.value)
